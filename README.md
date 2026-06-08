@@ -4,17 +4,17 @@ A multi-page restaurant menu website developed using HTML and CSS. The project p
 
 ## Features
 
-* Multi-page restaurant menu interface
-* Separate sections for vegetarian and non-vegetarian items
-* Dedicated ice cream menu page
-* User-friendly navigation between pages
-* Simple and responsive design
-* Lightweight and fast-loading website
+- Multi-page restaurant menu interface
+- Separate sections for vegetarian and non-vegetarian items
+- Dedicated ice cream menu page
+- User-friendly navigation between pages
+- Simple and responsive design
+- Lightweight and fast-loading website
 
 ## Technologies Used
 
-* HTML5
-* CSS3
+- HTML5
+- CSS3
 
 ## Project Structure
 
@@ -32,19 +32,19 @@ Menu_Card_Project/
 
 ### Main Menu
 
-![Main Menu](images/Screenshot%202026-06-05%20215044.png)
+![Main Menu](images/main-menu.png)
 
 ### Vegetarian Menu
 
-![Vegetarian Menu](images/Screenshot%202026-06-05%20215140.png)
+![Vegetarian Menu](images/veg-menu.png)
 
 ### Non-Vegetarian Menu
 
-![Non-Vegetarian Menu](images/Screenshot%202026-06-05%20215213.png)
+![Non-Vegetarian Menu](images/nonveg-menu.png)
 
 ### Ice Cream Menu
 
-![Ice Cream Menu](images/Screenshot%202026-06-05%20215235.png)
+![Ice Cream Menu](images/icecream-menu.png)
 
 ## How to Run
 
@@ -58,11 +58,11 @@ This project was developed to practice front-end web development concepts such a
 
 ## Future Enhancements
 
-* Improve responsiveness for mobile devices
-* Add CSS animations and hover effects
-* Include pricing filters and search functionality
-* Add online ordering functionality using JavaScript
-* Deploy the project using GitHub Pages
+- Improve responsiveness for mobile devices
+- Add CSS animations and hover effects
+- Include pricing filters and search functionality
+- Add online ordering functionality using JavaScript
+- Deploy the project using GitHub Pages
 
 ## Author
 
