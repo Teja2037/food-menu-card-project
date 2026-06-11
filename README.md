@@ -1,15 +1,48 @@
 # Restaurant Menu Card Website
 
-A multi-page restaurant menu website developed using HTML and CSS. The project provides an organized and visually appealing digital menu experience, allowing users to browse vegetarian dishes, non-vegetarian dishes, ice creams, and other menu categories through separate web pages.
+A multi-page restaurant menu website built using HTML and CSS. The application provides a digital menu experience where users can browse different food categories including vegetarian dishes, non-vegetarian dishes, and ice creams through separate web pages.
+
+## Key Highlights
+
+- Multi-Page Restaurant Menu Website
+- Category-Based Food Navigation
+- User-Friendly Interface
+- Responsive Design
+- Lightweight and Fast Loading
+- Organized Menu Presentation
+
+## Repository
+
+GitHub Repository:
+
+```text
+https://github.com/Teja2037/food-menu-card-project
+```
 
 ## Features
 
-- Multi-page restaurant menu interface
-- Separate sections for vegetarian and non-vegetarian items
-- Dedicated ice cream menu page
-- User-friendly navigation between pages
-- Simple and responsive design
-- Lightweight and fast-loading website
+### Menu Management
+
+- Browse restaurant menu categories
+- View vegetarian food items
+- View non-vegetarian food items
+- View ice cream menu
+- Navigate between menu pages
+
+### User Experience
+
+- Clean and attractive layout
+- Easy navigation between sections
+- Organized content structure
+- Responsive design for different screen sizes
+- Fast loading performance
+
+### Menu Categories
+
+- Main Menu Page
+- Vegetarian Menu
+- Non-Vegetarian Menu
+- Ice Cream Menu
 
 ## Technologies Used
 
@@ -19,14 +52,28 @@ A multi-page restaurant menu website developed using HTML and CSS. The project p
 ## Project Structure
 
 ```text
-Menu_Card_Project/
+food-menu-card-project/
 │
 ├── menu card.html
 ├── veg1.html
 ├── nonveg.html
 ├── ice.html
+├── README.md
+│
 └── images/
 ```
+
+## How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Teja2037/food-menu-card-project.git
+```
+
+2. Open `menu card.html` in any modern web browser.
+
+3. Navigate through the available menu categories.
 
 ## Screenshots
 
@@ -46,23 +93,29 @@ Menu_Card_Project/
 
 ![Ice Cream Menu](images/icecream-menu.png)
 
-## How to Run
-
-1. Download or clone the repository.
-2. Open `menu card.html` in any modern web browser.
-3. Navigate through the menu categories using the available links.
-
 ## Purpose
 
-This project was developed to practice front-end web development concepts such as webpage structure, navigation, layout design, and content organization using HTML and CSS.
+This project was developed to demonstrate front-end web development skills using HTML and CSS by creating a multi-page restaurant menu website with structured navigation and organized content presentation.
 
-## Future Enhancements
+## Learning Outcomes
 
-- Improve responsiveness for mobile devices
+- HTML Page Structure
+- CSS Styling and Layout Design
+- Multi-Page Website Development
+- Navigation Implementation
+- User Interface Design
+- Content Organization
+- Responsive Web Design
+
+## Future Improvements
+
+- Improve mobile responsiveness
 - Add CSS animations and hover effects
-- Include pricing filters and search functionality
-- Add online ordering functionality using JavaScript
-- Deploy the project using GitHub Pages
+- Implement search functionality
+- Add food pricing filters
+- Integrate online ordering functionality
+- Deploy using GitHub Pages
+- Add dark mode support
 
 ## Author
 
@@ -70,4 +123,6 @@ This project was developed to practice front-end web development concepts such a
 
 B.Tech in Computer Science and Engineering
 
-Software Engineering Fresher seeking opportunities in the IT industry to apply and strengthen skills in web development, software engineering, and problem-solving.
+Aspiring Software Engineer actively seeking opportunities in the IT industry to apply and enhance skills in software development, web technologies, and problem-solving while contributing to innovative projects.
+
+GitHub Profile: https://github.com/Teja2037
